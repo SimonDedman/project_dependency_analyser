@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
+doi: "10.5281/zenodo.24731728"
 title: "projectDependencyAnalyser: R project workflow analysis and automation"
 abstract: >-
   R package that catalogues file dependencies in R projects, determines script execution

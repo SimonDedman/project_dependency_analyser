@@ -1,5 +1,7 @@
 # projectDependencyAnalyser
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731728.svg)](https://doi.org/10.5281/zenodo.24731728)
+
 Comprehensive toolkit for analyzing, documenting, and automating R project workflows. Automatically catalogs file dependencies, determines script execution order, creates network visualizations, and converts workflows to the `targets` package format.
 
 ## Installation
