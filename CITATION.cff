@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "projectDependencyAnalyser: R project workflow analysis and automation"
+abstract: >-
+  R package that catalogues file dependencies in R projects, determines script execution
+  order, draws network visualisations, annotates scripts with dependency information, and
+  converts workflows to the targets package format for reproducible pipelines.
+authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0002-9108-972X"
+    affiliation: "Florida International University"
+repository-code: "https://github.com/SimonDedman/project_dependency_analyser"
+license: MIT
+keywords:
+  - R
+  - workflow
+  - reproducibility
+  - targets
+  - dependency analysis
